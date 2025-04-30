@@ -1,5 +1,0 @@
-Welcome to the flowchart wiki!
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart]]
-
-[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pattern]]
