@@ -1165,6 +1165,11 @@
                 ],
                 "default": "0.618",
                 "optimize": false
+              },
+              "buy_additional_indicator": {
+                "type": "CategoricalParameter",
+                "default": "NONE",
+                "optimize": true
               }
             },
             "sell": {
@@ -1199,6 +1204,11 @@
                 ],
                 "default": "0.786",
                 "optimize": false
+              },
+              "sell_additional_indicator": {
+                "type": "CategoricalParameter",
+                "default": "NONE",
+                "optimize": true
               }
             },
             "protection": {
